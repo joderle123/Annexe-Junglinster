@@ -36,6 +36,21 @@ Wenig Text, viel selbst tun. Diese Bausteine kommen in Kapitel 1–4 immer wiede
 - `SKILLS-1` … `SKILLS-10` – öffnet die Skills-Stunden eines Kapitels
 - `DEUTSCH`, `MATHE`, `FRANCAIS` – startet eine Fachstunde im eigenen Modul
 - Missions-Codes (z. B. `TANK-6`) stehen am Ende jeder Stunde im REAL-TALK-Heft
+- `TEST-FR1` – **Prüfungs-Training Französisch Modul 1** (Les jours, l’heure et les verbes, 60 Punkte), siehe unten
+
+## Prüfungs-Training `TEST-FR1` – „Prêt pour le test !“
+Für Schülerinnen und Schüler, die zu Hause nicht lernen (können). Gebaut wie der Test Français Modul 1:
+Ex. 1 Les jours · Ex. 2 L’heure und Emploi du temps · Ex. 3 Être et avoir · Ex. 4 Aller · Ex. 5 Texte inconnu · Ex. 6 Production écrite.
+- **Jeden Tag 10 Minuten „Training von heute“.** Erst kurz erklären, dann üben: zuerst antippen, dann Kacheln bauen, dann selbst schreiben – wie im Test.
+- **Fehler kommen wieder**, bis sie sitzen. Nach einem Schreibfehler wird das richtige Wort einmal abgeschrieben.
+- **Drei Sterne pro Teil gibt es erst, wenn es auch am nächsten Tag noch klappt** (Lernen mit Pausen).
+- **Prognose:** „Wenn heute Test wäre: ca. … / 60“ – der Boss „Le Test“ verliert mit jedem gelernten Punkt Lebenspunkte.
+- **Spaß:** Minispiele mit Rekorden (Tage-Sprint, Uhr stellen, Verb-Blitz), Jetons für den Shop nur fürs Üben, Tage-Serie 🔥.
+- **Bosskampf = Probe-Test** mit neuen Aufgaben (nicht die Testaufgaben), Teil für Teil, mit Pause dazwischen. Ab 45 Punkten: Krone „Bien joué“.
+  Ex. 6 (der eigene Text) wird von der App nur ungefähr bewertet.
+- **Mon texte:** Der eigene Text wird aus Bausteinen gebaut (8–10 Sätze mit je suis, j’ai, je vais, Uhrzeit) und dann mit Lücken und aus dem Kopf gelernt.
+- **Lernblatt** zum Ausdrucken (alle Regeln + der eigene Text).
+- **Lehrer-Ansicht:** geübte Tage und Minuten, Prognose, Probe-Tests mit Punkten je Teil, was schon sitzt, was noch geübt wird (mit typischen Fehlern).
 
 ## Lehrer-Ansicht (Code `LEHRER`)
 - **Geschichte:** je Kapitel die eigenen Entscheidungen in einfachen Sätzen, ohne Urteil; das Thema;
