@@ -31,7 +31,13 @@ Wenig Text, viel selbst tun. Diese Bausteine kommen in Kapitel 1–4 immer wiede
   (Kreis halten = einatmen, loslassen = lang ausatmen). Hilfe holen ist nie gesperrt.
 - **Verdachts-Wand:** Am Ende eines Tages: Wer macht die Fotos? Nur Spuren zählen. „Noch zu früh“ ist eine gute Antwort.
 
-## Codes (im Spiel auf 🎟 tippen)
+## Codes (im Spiel auf 🎟 tippen – oder gleich im Startmenü)
+**Direkt aus dem Startmenü:** „🎟 Code eingeben“. Dann startet die Geschichte nicht, man arbeitet sofort an der Mission oder am Training.
+- Ist auf dem gewählten Platz (1, 2 oder 3) schon ein Spielstand, gehen Jetons und Belohnungen dorthin.
+- Ist der Platz frei, legt man kurz einen Spielstand an (nur Name und Figur). Er steht dann als „Name · nur Codes“ im Startmenü.
+- Später startet „Geschichte starten“ Kapitel 1 ganz normal von vorn – Jetons, Belohnungen und Resümees bleiben.
+- Fachstunden (`DEUTSCH`, `MATHE`, `FRANCAIS`) brauchen die Schule im Spiel und gehen nur im laufenden Spiel.
+
 - `LEHRER` – Lehrer-Ansicht (siehe unten)
 - `SKILLS-1` … `SKILLS-10` – öffnet die Skills-Stunden eines Kapitels
 - `DEUTSCH`, `MATHE`, `FRANCAIS` – startet eine Fachstunde im eigenen Modul
