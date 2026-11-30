@@ -56,6 +56,8 @@ Ex. 1 Les jours · Ex. 2 L’heure und Emploi du temps · Ex. 3 Être et avoir �
   Ex. 6 (der eigene Text) wird von der App nur ungefähr bewertet.
 - **Mon texte:** Der eigene Text wird aus Bausteinen gebaut (8–10 Sätze mit je suis, j’ai, je vais, Uhrzeit) und dann mit Lücken und aus dem Kopf gelernt.
 - **Lernblatt** zum Ausdrucken (alle Regeln + der eigene Text).
+- **🔊 Hören:** alle französischen Sätze sind aufgenommen (freie Stimme, etwas langsamer) und laufen auch ohne Internet. Nur der eigene Vorname wird von der Gerätestimme gelesen.
+- **Aufhören:** ✕ mitten in einer Übung → „Zur Übungs-Auswahl“ (zurück zur Karte), „Ganz schließen“ oder „Weiterüben“. Der Stand ist immer gespeichert.
 - **Lehrer-Ansicht:** geübte Tage und Minuten, Prognose, Probe-Tests mit Punkten je Teil, was schon sitzt, was noch geübt wird (mit typischen Fehlern).
 
 ## Lehrer-Ansicht (Code `LEHRER`)
