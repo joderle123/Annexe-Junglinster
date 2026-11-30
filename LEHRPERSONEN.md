@@ -31,6 +31,13 @@ Wenig Text, viel selbst tun. Diese Bausteine kommen in Kapitel 1–4 immer wiede
   (Kreis halten = einatmen, loslassen = lang ausatmen). Hilfe holen ist nie gesperrt.
 - **Verdachts-Wand:** Am Ende eines Tages: Wer macht die Fotos? Nur Spuren zählen. „Noch zu früh“ ist eine gute Antwort.
 
+## Sprachen: Deutsch und Französisch
+Das ganze Spiel gibt es auch auf Französisch: `lycee-fr.html` (Startseite: „Jouer en français“, im Startmenü unten 🌐).
+Übersetzt sind die Geschichte, alle Gespräche, die REAL-TALK-Missionen mit Aufgaben und Blättern, die Lehrer-Ansicht
+und die Menüs. Die Codes sind dieselben. Der Spielstand bleibt beim Wechsel der Sprache erhalten (gleiches Gerät, gleicher Browser).
+Bewusst deutsch bleiben die Deutsch-Stunde und deutsche Wörter, die man lernen soll. Das Prüfungs-Training `TEST-FR1`
+bleibt französisch; seine deutschen Hilfen sind in der französischen Fassung auf Französisch.
+
 ## Codes (im Spiel auf 🎟 tippen – oder gleich im Startmenü)
 **Direkt aus dem Startmenü:** „🎟 Code eingeben“. Dann startet die Geschichte nicht, man arbeitet sofort an der Mission oder am Training.
 - Ist auf dem gewählten Platz (1, 2 oder 3) schon ein Spielstand, gehen Jetons und Belohnungen dorthin.
