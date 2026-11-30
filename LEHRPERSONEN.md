@@ -47,18 +47,25 @@ Wenig Text, viel selbst tun. Diese Bausteine kommen in Kapitel 1–4 immer wiede
 ## Prüfungs-Training `TEST-FR1` – „Prêt pour le test !“
 Für Schülerinnen und Schüler, die zu Hause nicht lernen (können). Gebaut wie der Test Français Modul 1:
 Ex. 1 Les jours · Ex. 2 L’heure und Emploi du temps · Ex. 3 Être et avoir · Ex. 4 Aller · Ex. 5 Texte inconnu · Ex. 6 Production écrite.
-- **Jeden Tag 10 Minuten „Training von heute“.** Erst kurz erklären, dann üben: zuerst antippen, dann Kacheln bauen, dann selbst schreiben – wie im Test.
+- **Ein klarer Weg mit 7 Etappen** – genau die Teile des Tests. Jede Etappe hat immer dieselben drei Schritte:
+  **① Lernen** (Regel für Regel: kurze Erklärung, Beispiel, „So fragt der Test“, typischer Fehler – danach gleich 2–3 Aufgaben dazu),
+  **② Üben** (8 gemischte Aufgaben mit Tipp und Erklärung, erst antippen, dann Kacheln bauen, dann selbst schreiben),
+  **③ Wie im Test** (genau dieser Teil des Tests, ohne Hilfe, mit Punkten; geschafft ab ¾ der Punkte, z. B. 7,5 von 10).
+- **Der große Knopf „Los geht’s“** zeigt immer den nächsten Schritt; am Ende jedes Schritts steht „Als Nächstes …“ mit „Weiter“. Niemand muss suchen.
+  Klappt ③ zweimal nicht, geht der Weg trotzdem weiter – die Fehler kommen beim Wiederholen zurück.
+- **Jede Aufgabe sagt genau, was gefragt ist:** oben auf Deutsch („Welcher Tag kommt danach? Schreib die Antwort ins Feld …“), im Blatt die französische Consigne wie im Test (z. B. « Écris le jour qui vient après. »).
+- **Nach jedem Schritt:** „Das merkst du dir“ (die Regeln der Etappe in einer Liste) und die eigenen Fehler mit Erklärung.
+- **An einem neuen Tag** startet der Weg mit einem kurzen Aufwärmen (6 Aufgaben aus den schon geübten Etappen). „🔁 Wiederholen“ gibt es jederzeit unten in der Übersicht.
 - **Fehler kommen wieder**, bis sie sitzen. Nach einem Schreibfehler wird das richtige Wort einmal abgeschrieben.
-- **Drei Sterne pro Teil gibt es erst, wenn es auch am nächsten Tag noch klappt** (Lernen mit Pausen).
 - **Prognose:** „Wenn heute Test wäre: ca. … / 60“ – der Boss „Le Test“ verliert mit jedem gelernten Punkt Lebenspunkte.
-- **Spaß:** Minispiele mit Rekorden (Tage-Sprint, Uhr stellen, Verb-Blitz), Jetons für den Shop nur fürs Üben, Tage-Serie 🔥.
-- **Bosskampf = Probe-Test** mit neuen Aufgaben (nicht die Testaufgaben), Teil für Teil, mit Pause dazwischen. Ab 45 Punkten: Krone „Bien joué“.
+- **Spaß:** Bonus-Spiele in den Etappen (Tage-Sprint, Uhr stellen, Verb-Blitz) mit Rekorden, Jetons für den Shop nur fürs Lernen, Tage-Serie 🔥.
+- **Test blanc = Bosskampf** am Ende des Wegs: alle Teile mit neuen Aufgaben (nicht die Testaufgaben), Teil für Teil, mit Pause dazwischen. Ab 45 Punkten: Krone „Bien joué“.
   Ex. 6 (der eigene Text) wird von der App nur ungefähr bewertet.
-- **Mon texte:** Der eigene Text wird aus Bausteinen gebaut (8–10 Sätze mit je suis, j’ai, je vais, Uhrzeit) und dann mit Lücken und aus dem Kopf gelernt.
-- **Lernblatt** zum Ausdrucken (alle Regeln + der eigene Text).
+- **Etappe 7 – Mon texte:** ① den eigenen Text aus Bausteinen bauen (8–10 Sätze mit je suis, j’ai, je vais, Uhrzeit), ② mit Lücken und aus dem Kopf lernen, ③ frei schreiben wie im Test.
+- **Lernblatt** zum Ausdrucken (alle Regeln + der eigene Text); in jeder Etappe außerdem „Alles auf einen Blick“.
 - **🔊 Hören:** alle französischen Sätze sind aufgenommen (freie Stimme, etwas langsamer) und laufen auch ohne Internet. Nur der eigene Vorname wird von der Gerätestimme gelesen.
-- **Aufhören:** ✕ mitten in einer Übung → „Zur Übungs-Auswahl“ (zurück zur Karte), „Ganz schließen“ oder „Weiterüben“. Der Stand ist immer gespeichert.
-- **Lehrer-Ansicht:** geübte Tage und Minuten, Prognose, Probe-Tests mit Punkten je Teil, was schon sitzt, was noch geübt wird (mit typischen Fehlern).
+- **Aufhören:** ✕ mitten in einem Schritt → „Zur Übersicht“, „Ganz schließen“ oder „Weiterüben“. Der Stand ist immer gespeichert.
+- **Lehrer-Ansicht:** Lernweg (welche Etappe gelernt, geübt, mit wie vielen Punkten geschafft), geübte Tage und Minuten, Prognose, Probe-Tests mit Punkten je Teil, was schon sitzt, was noch geübt wird (mit typischen Fehlern).
 
 ## Lehrer-Ansicht (Code `LEHRER`)
 - **Geschichte:** je Kapitel die eigenen Entscheidungen in einfachen Sätzen, ohne Urteil; das Thema;
