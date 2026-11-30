@@ -12,6 +12,7 @@ Grenzen setzen, digitale Welt, Gruppendruck – gelernt durch Entscheidungen, ni
 | `index.html` | Startseite mit Kurzanleitung |
 | `lycee.html` | Das Spiel (eine Datei, läuft auch ohne Internet) |
 | `lycee-fr.html` | Das Spiel auf Französisch – Le jeu en français (gleicher Inhalt, Spielstand bleibt beim Wechseln) |
+| `lycee-en.html` | Das Spiel auf Englisch – The game in English |
 | `lycee.webmanifest`, `lycee-sw.js`, `lycee-pwa/` | iPad-App: Symbol auf dem Home-Bildschirm, offline, automatische Updates |
 | `LEHRPERSONEN.md` | Hinweise für den Unterricht |
 
