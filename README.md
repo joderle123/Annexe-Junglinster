@@ -14,6 +14,8 @@ Grenzen setzen, digitale Welt, Gruppendruck – gelernt durch Entscheidungen, ni
 | `lycee-fr.html` | Das Spiel auf Französisch – Le jeu en français (gleicher Inhalt, Spielstand bleibt beim Wechseln) |
 | `lycee-en.html` | Das Spiel auf Englisch – The game in English |
 | `lycee.webmanifest`, `lycee-sw.js`, `lycee-pwa/` | iPad-App: Symbol auf dem Home-Bildschirm, offline, automatische Updates |
+| `h/` | Abspiel-Seite der Hörtexte (Ziel der QR-Codes in den Modulheften und Toolbox-Blättern) |
+| `qr/` | Alle QR-Codes der Hörtexte als Druckbögen, je Heft einer (z. B. zum Überkleben alter Codes) |
 | `LEHRPERSONEN.md` | Hinweise für den Unterricht |
 
 ## Datenschutz

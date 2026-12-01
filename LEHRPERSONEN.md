@@ -38,6 +38,12 @@ und die Menüs. Die Codes sind dieselben. Der Spielstand bleibt beim Wechsel der
 Bewusst deutsch bleiben die Deutsch-Stunde und deutsche Wörter, die man lernen soll. Das Prüfungs-Training `TEST-FR1`
 bleibt französisch; seine deutschen Hilfen sind in der französischen bzw. englischen Fassung übersetzt.
 
+## Hörtexte und QR-Codes der Modulhefte
+Die QR-Codes in den Modulheften (Deutsch, Français) und auf den Toolbox-Blättern öffnen die Abspiel-Seite im Ordner `h/`
+(gleicher Zweig wie das Spiel). Alle QR-Codes gibt es zusätzlich als Druckbögen im Ordner `qr/` – je Heft ein Bogen.
+Ältere Ausdrucke zeigen noch auf die alte Adresse: Bogen des Hefts drucken, ausschneiden und über den alten Code kleben.
+Der kleine Code unter dem Titel (z. B. `de1-03h`) steht auch im Heft.
+
 ## Codes (im Spiel auf 🎟 tippen – oder gleich im Startmenü)
 **Direkt aus dem Startmenü:** „🎟 Code eingeben“. Dann startet die Geschichte nicht, man arbeitet sofort an der Mission oder am Training.
 - Ist auf dem gewählten Platz (1, 2 oder 3) schon ein Spielstand, gehen Jetons und Belohnungen dorthin.
