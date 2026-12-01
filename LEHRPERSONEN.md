@@ -57,6 +57,15 @@ Der kleine Code unter dem Titel (z. B. `de1-03h`) steht auch im Heft.
 - Missions-Codes (z. B. `TANK-6`) stehen am Ende jeder Stunde im REAL-TALK-Heft
 - `TEST-FR1` – **Prüfungs-Training Französisch Modul 1** (Les jours, l’heure et les verbes, 60 Punkte), siehe unten
 
+## Kompass · Vertiefung im Spiel (ohne Code)
+Im 🎟-Fenster steht oben der Abschnitt „🧭 Kompass · Vertiefung im Spiel“: alle 36 Kapitel der Kompass-Hefte #00–#08, je Heft eine Zeile.
+Ein Tipp auf ein Kapitel startet es, ein Code ist nicht nötig. Jedes Kapitel dauert etwa 15 bis 20 Minuten und vertieft, was im Kurs dran war:
+- ein **Experiment mit Vorhersage**, das jede Schülerin und jeder Schüler selbst misst (z. B. Gruppendruck mit Linien, Stopp-Spiel, Teilen oder nehmen, Pause mit und ohne Feed), danach ein kurzer Fakt mit Quelle
+- kurze Teile mit neuen Beispielen (Mythos oder Fakt, Sortieren, Situationen, Reihenfolge, Ampel) und eine **Achtsamkeitsübung** zum Vorlesen-Lassen
+- am Ende der **Kapitel-Check** 😀 😐 🙁 und ein **Blatt** (als PDF teilen oder drucken); Persönliches kann man auf „nur für mich“ stellen
+- mit allen Sternen gibt es ein Teil für die Garderobe; in der Lehrer-Ansicht stehen die Ergebnisse und zwei Gesprächsfragen
+- Die Kompass-Kapitel gibt es vorerst nur in der deutschen Fassung des Spiels.
+
 ## Prüfungs-Training `TEST-FR1` – „Prêt pour le test !“
 Für Schülerinnen und Schüler, die zu Hause nicht lernen (können). Gebaut wie der Test Français Modul 1:
 Ex. 1 Les jours · Ex. 2 L’heure und Emploi du temps · Ex. 3 Être et avoir · Ex. 4 Aller · Ex. 5 Texte inconnu · Ex. 6 Production écrite.
