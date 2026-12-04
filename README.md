@@ -1,8 +1,8 @@
 # Annexe Junglinster
 
-Ein 3D-Spiel für die 7e. Eine Woche in der Annexe, ein anonymer Account, Entscheidungen mit Folgen.
-Dahinter steckt der Skills-Kurs REAL TALK (Jahr 1): Gefühle verstehen und regulieren, Gedanken prüfen,
-Grenzen setzen, digitale Welt, Gruppendruck – gelernt durch Entscheidungen, nicht durch Erklärungen.
+Die Annexe als 3D-Lernort, ohne Geschichte. Die Jugendlichen laufen frei durch die Schule und üben im eigenen Tempo:
+Prüfungs-Training für Deutsch, Mathe und Français (Module 1–9), die Kompass-Kapitel, Arbeitsblätter und Lektionen.
+In der Kantine, auf dem Hof und in der Turnhalle gibt es Pausenspiele (Streetball 3 gegen 3, Straßenfußball im Käfig, Tischtennis, Skaten, Billard, Darts, Tischkicker …). Jetons gibt es nur fürs Lernen.
 
 **Spielen:** `index.html` öffnen (oder die GitHub-Pages-Adresse dieses Repos). Läuft im Browser auf iPad, Computer und Handy.
 
@@ -21,7 +21,7 @@ Grenzen setzen, digitale Welt, Gruppendruck – gelernt durch Entscheidungen, ni
 ## Datenschutz
 - Keine Anmeldung, keine Werbung, keine Statistik, keine Verbindungen zu anderen Diensten.
 - Spielstände und Resümees bleiben im Browser des Geräts. Geteilt wird nur, was jemand selbst teilt (AirDrop, Mail).
-- Alle Personen und Ereignisse sind erfunden.
+- Alle Personen und Texte sind erfunden.
 
 ## Hilfe
 Kinder- und Jugendtelefon 116 111 · Notruf 112 · Polizei 113 · BEE SECURE Helpline 8002 1234
