@@ -4,7 +4,7 @@ Die Annexe als 3D-Lernort, ohne Geschichte. Die Jugendlichen laufen frei durch d
 Prüfungs-Training für Deutsch, Mathe und Français (Module 1–9), die Kompass-Kapitel, Arbeitsblätter und Lektionen.
 In der Kantine, auf dem Hof und in der Turnhalle gibt es Pausenspiele (Streetball 3 gegen 3, Straßenfußball im Käfig, Tischtennis, Skaten, Billard, Darts, Tischkicker …). Jetons gibt es nur fürs Lernen.
 
-**Spielen:** `index.html` öffnen (oder die GitHub-Pages-Adresse dieses Repos). Läuft im Browser auf iPad, Computer und Handy.
+**Spielen:** Link in Safari oder Chrome öffnen: https://joderle123.github.io/Annexe-Junglinster/lycee.html – auf dem iPad dann Teilen → „Zum Home-Bildschirm“ (läuft danach auch offline). **Nicht als ZIP herunterladen:** Auf dem iPad lassen sich HTML-Dateien aus „Dateien“ nicht spielen.
 
 ## Was drin ist
 | Datei | Wofür |
