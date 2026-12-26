@@ -28,6 +28,7 @@ Kompass-Kapitel, Arbeitsblätter, Lektionen, Level, Garderobe und Abzeichen.
 
 ## Fürs echte Leben: 17 Spiele mit Alltagskompetenz
 Alle stehen oben im Menü **Spiele** (Ball-Knopf oben rechts) und zusätzlich an ihrem Ort in der Schule.
+Eine Druckseite mit Bildern liegt als `Fuers-echte-Leben_Uebersicht.pdf` neben dieser Datei.
 Eine Runde dauert meist 2 bis 5 Minuten. Es passt also in den Einstieg, in die letzten Minuten oder als Station.
 
 | Spiel | Ort | Was man dabei lernt | Passt zu |
