@@ -3,7 +3,7 @@
 **Annexe Junglinster** ist die Schule als Lernort. Es gibt keine Geschichte. Die Schülerinnen und Schüler laufen frei
 durch die Annexe und üben im eigenen Tempo, was im Unterricht dran ist: Fach-Module (Deutsch, Mathe, Français),
 Prüfungs-Training und die Kompass-Kapitel. In der Pause gibt es Spiele. **Jetons gibt es nur fürs Lernen.**
-Die Minispiele sind frei, bringen aber keine Jetons.
+Die Minispiele sind frei, bringen aber keine Jetons. Viele davon üben etwas, das man im Alltag braucht (siehe „Fürs echte Leben“).
 
 ## So ist die Schule aufgebaut
 Man startet in der **Eingangshalle**. Oben links steht in jedem Raum, wofür er da ist.
@@ -17,6 +17,7 @@ Man startet in der **Eingangshalle**. Oben links steht in jedem Raum, wofür er 
 | **Lehrerzimmer** | Laptop auf dem Tisch: Lehrer-Ansicht |
 | **Kantine** | Pausenraum: Tischkicker, Billard (mit Effet und Ansicht von oben), Darts (301), Spielautomat, Tanzfläche |
 | **Hof, Turnhalle, Stade** | Streetball 3 gegen 3, Tischtennis (mit Hilfe-Ring), Skaten (mit Hilfe), Volleyball, Straßenfußball 5 gegen 5 im Käfig (Banden, Tricks), Elfmeter |
+| **Atelier, Kunstraum, Informatikraum, Sekretariat** | Werkstatt- und Alltagsspiele: aufbauen, Strom, Fahrrad, Zimmerplan, Betrug erkennen, Geld einteilen |
 | **Spind** (Gang) | Garderobe und Shop |
 
 Uhrzeit und Jahreszeit folgen dem echten Datum (Laub im Herbst, Schnee im Winter, Deko zu Halloween und Weihnachten).
@@ -25,12 +26,43 @@ Andere Jugendliche laufen nur im Hintergrund herum. Man spricht nicht mit ihnen.
 **📒 Mein Jahr** (Knopf oben rechts oder am Brett) zeigt, was jemand schon geschafft hat: Prüfungs-Trainings,
 Kompass-Kapitel, Arbeitsblätter, Lektionen, Level, Garderobe und Abzeichen.
 
+## Fürs echte Leben: 17 Spiele mit Alltagskompetenz
+Alle stehen oben im Menü **Spiele** (Ball-Knopf oben rechts) und zusätzlich an ihrem Ort in der Schule.
+Eine Runde dauert meist 2 bis 5 Minuten. Es passt also in den Einstieg, in die letzten Minuten oder als Station.
+
+| Spiel | Ort | Was man dabei lernt | Passt zu |
+|---|---|---|---|
+| 📏 **Augenmaß** | Saal 1.06 | Mengen, Längen, Winkel, Bruchteile und Zeit schätzen, auch als Duell zu zweit | Mathe: Größen, Brüche, Winkel |
+| 🔧 **Aufbauen** | Atelier | Bauplan ohne Worte lesen, Möbel Schritt für Schritt bauen und belasten | Raumvorstellung, Praktikum |
+| ♻️ **Am Fließband** | Kantine | Abfall trennen | Umwelt, `TEST-DE8` |
+| ☎️ **112** | Eingangshalle | Notfall melden: wo, was, wer; Rückfragen beantworten | Erste Hilfe, Deutsch: Hören und Sprechen |
+| 🥐 **Boulangerie** | gegenüber der Schule | Bestellungen hören und verstehen | Français: Einkaufen |
+| 🚲 **Radwerkstatt** | Atelier | Platten flicken, Rad prüfen, richtig schalten | Technik, Verkehr |
+| 🧺 **Waschtag** | Sporthalle | Etiketten lesen, sortieren, Programm wählen | Selbstständig wohnen |
+| 🚗 **Bremspunkt** | Straße vor der Schule | Reaktionsweg und Bremsweg bei Tempo, Nässe und Schnee | Verkehr, Mathe: Zusammenhänge |
+| 📐 **Zimmerplan** | Kunstraum | Maßstab, Fläche, Budget; danach das Zimmer in 3D ansehen | Mathe: Fläche |
+| ⚡ **Unter Strom** | Atelier | Stromkreise, Reihe und parallel, Sicherung und Verbrauch | Naturwissenschaften |
+| 🧭 **Postenlauf** | Hof | Karte lesen, Himmelsrichtungen, Kompass | Géographie, Mathe: Winkel |
+| 🐷 **Mein Monat** | Sekretariat | Geld einteilen, Unerwartetes auffangen, Kosten aufs Jahr rechnen | Mathe: Prozente, Taschengeld |
+| 🕵️ **Echt oder Falle?** | Informatikraum | Betrugs-Nachrichten und falsche Adressen erkennen | Kompass #07 Netz |
+| 💶 **An der Kasse** | Kantine | Rückgeld, passend zahlen, überschlagen | Mathe: Dezimalzahlen |
+| 🥞 **Nach Rezept** | Kantine | Abwiegen, auf mehr Personen umrechnen; das Rezept gibt es zum Mitnehmen | Mathe: Dreisatz |
+| 🚌 **Abfahrt!** | Haltestelle | Fahrplan lesen, rückwärts rechnen, pünktlich ankommen | Mathe: Zeit |
+| ❤️ **Herzdruck** | Sporthalle | Herzdruckmassage im richtigen Takt | Erste Hilfe |
+
+- **Sternenweg:** Für jede Runde gibt es bis zu 3 Sterne. Sterne schalten fünf Teile für die Garderobe frei (Rucksack bei 10, Pinguin bei 25, Sneaker bei 45, Fuchs bei 75, Flügel bei 120). Jetons gibt es dafür nicht.
+- **Verbindung zum Unterricht:** Nach passenden Teilen im Prüfungs-Training steht der Knopf „In der Annexe ausprobieren“. Er führt direkt ins Spiel.
+- **Idee für die Stunde:** ein Spiel für alle, 5 Minuten. Danach eine Frage: „Was hast du beim zweiten Versuch anders gemacht?“
+- Preise, Verbrauch und Bremswege sind gerundete Beispielwerte. Herzdruck und 112 ersetzen keinen Erste-Hilfe-Kurs.
+- Weitere Spiele mit Lerngehalt: 🌍 Wo ist das? (Lesesaal), 🔐 Tresor knacken (CDI), 🎭 Zeig’s mir! (Kantine, für Teams), 🧱 Bau nach Ansage (SePAS), 🤖 Roboter-Labor, 🌉 Brücken bauen, 🎨 Muster-Studio, 🎹 Beat-Studio.
+
 ## Das Brett und die Codes
 Schreiben Sie einen Code an die Tafel. Die Schülerinnen und Schüler tippen ihn am Brett in der Halle oder im 🎟-Fenster ein.
 Der Code bleibt danach als „Dein Auftrag“ am Brett stehen. So findet man ihn in der nächsten Stunde wieder.
-- `KP05-3` – Kompass-Heft #05, Kapitel 3 (allgemein `KPhh-n`, Hefte #00–#08)
+- `KP05-3` – Kompass-Heft #05, Kapitel 3 (allgemein `KPhh-n`, Hefte #00–#15)
 - `TEST-DE1` … `TEST-DE9`, `TEST-MA1` … `TEST-MA9`, `TEST-FR1` … `TEST-FR9` – Prüfungs-Training des Moduls
-- `DEUTSCH`, `MATHE`, `FRANCAIS` – nächste Lektion im eigenen Modul; mit Modulnummer (`MATHE-4`) wird das Modul eingestellt
+- `TEST-DE7E`, `TEST-MA6E`, `TEST-FR5E` … – dasselbe für die Technique (Klassen 7e, 6e, 5e)
+- `DEUTSCH`, `MATHE`, `FRANCAIS` – nächste Lektion im eigenen Modul; mit Modulnummer (`MATHE-4`) oder Klasse (`MATHE-7E`) wird die Stufe eingestellt
 - `LEHRER` – Lehrer-Ansicht
 
 **Direkt aus dem Startmenü:** „🎟 Code eingeben“ startet Training oder Kompass sofort, ohne in die Schule zu gehen.
@@ -38,13 +70,13 @@ Ist auf dem gewählten Platz (1, 2 oder 3) schon ein Spielstand, gehen Jetons un
 Ist der Platz frei, legt man kurz einen Spielstand an (nur Name und Figur). Lektionen (`DEUTSCH`, `MATHE`, `FRANCAIS`) gehen nur in der Schule.
 
 ## Kompass · Vertiefung im Spiel (ohne Code)
-In der Schule: vor der Bühne in der **Aula**. Dort und im 🎟-Fenster stehen alle 36 Kapitel der Kompass-Hefte #00–#08, je Heft eine Zeile.
+In der Schule: vor der Bühne in der **Aula**. Dort und im 🎟-Fenster stehen alle 64 Kapitel der Kompass-Hefte #00–#15, je Heft eine Zeile.
 Ein Tipp auf ein Kapitel startet es, ein Code ist nicht nötig. Jedes Kapitel dauert etwa 15 bis 20 Minuten und vertieft, was im Kurs dran war:
 - ein **Experiment mit Vorhersage**, das jede Schülerin und jeder Schüler selbst misst (z. B. Gruppendruck mit Linien, Stopp-Spiel, Teilen oder nehmen, Pause mit und ohne Feed), danach ein kurzer Fakt mit Quelle
 - kurze Teile mit neuen Beispielen (Mythos oder Fakt, Sortieren, Situationen, Reihenfolge, Ampel) und eine **Achtsamkeitsübung** zum Vorlesen-Lassen
 - am Ende der **Kapitel-Check** 😀 😐 🙁 und ein **Blatt** (als PDF teilen oder drucken); Persönliches kann man auf „nur für mich“ stellen
 - mit allen Sternen gibt es ein Teil für die Garderobe; in der Lehrer-Ansicht stehen die Ergebnisse und zwei Gesprächsfragen
-- Die Kompass-Kapitel gibt es vorerst nur in der deutschen Fassung des Spiels.
+- Die Kompass-Kapitel gibt es auf Deutsch, Französisch und Englisch.
 
 ## Prüfungs-Training für jedes Modul: Deutsch, Mathe, Français (ohne Code)
 In der Schule: an der **Tafel in Saal 1.04** (oder 1.06). Dort und im 🎟-Fenster steht „📚 Prüfungs-Training“: je eine Zeile für Deutsch, Mathe und Français mit den Modulen M1–M9.
@@ -92,6 +124,21 @@ Die Teile (Etappen) mit Punkten:
 - M8 `TEST-FR8` „Famille et santé“: Qu’est-ce qui se passe ? 9 · Le corps qui bouge 9 · Tu peux m’aider ? 8 · À table ! 8 · Acheter malin 8 · Texte inconnu 10 · Mon texte : régler une dispute 8
 - M9 `TEST-FR9` „La vie culturelle“: Chacun ses goûts ! 9 · Une chanson qui fait du bien 8 · Ailleurs, c’est comment ? 9 · On fait une enquête ! 8 · Les chiffres parlent 8 · Texte inconnu 10 · Mon texte : mon coup de cœur 8
 
+**Technique (7e, 6e, 5e)**
+Bei der Wahl der Stufe stehen neben M1–M9 auch 7e, 6e und 5e. Aufbau und Bedienung sind dieselben.
+- 7e `TEST-MA7E` „Zahlen, Brüche, Daten“: Teilbarkeit 10 · Potenzen und Quadratwurzeln 10 · Erweitern, Kürzen, Rechnen 10 · Schlau rechnen und Reihenfolge 10 · Dreiecke und Winkel 10 · Daten: Umfrage, Mittelwert, Median 10
+- 6e `TEST-MA6E` „Prozente, Terme, Körper“: Brüche addieren und subtrahieren 10 · Prozent: die drei Fragen 10 · Der Dreisatz 10 · Mal und geteilt: die Vorzeichenregel 10 · Ausmultiplizieren und Ausklammern 10 · Volumen von Quader, Prisma, Zylinder 10
+- 5e `TEST-MA5E` „Gleichungen, Pythagoras, Zufall“: Gleichungen für Fortgeschrittene 12 · Proportional oder umgekehrt? 8 · Der Satz des Pythagoras 12 · Winkel an Parallelen 8 · Wahrscheinlichkeit 10 · Potenzregeln und binomische Formeln 10
+- 7e `TEST-DE7E` „Wortarten, Fälle, Erzählen“: Wortarten und Wortfamilien 10 · Die vier Fälle 10 · Präteritum: Biografien und Sagen 10 · Rechtschreibung und Satzzeichen 12 · Fabel, Sage, Bericht, Beschreibung 10 · Mein Text: Nacherzählung 8
+- 6e `TEST-DE6E` „Satzbau, Zeiten, Inhaltsangabe“: Satzglieder 10 · Nebensätze und Kommas 12 · Zeitformen und Textsorten 10 · Das Passiv 10 · Kurzgeschichte, Sachtext, Nachricht 10 · Mein Text: Inhaltsangabe 8
+- 5e `TEST-DE5E` „Indirekte Rede, Argumente, Stellungnahme“: würde, hätte, wäre 10 · Indirekte Rede 10 · Relativsätze 10 · Überzeugend argumentieren 12 · Kurzgeschichte, Gedicht, Kommentar 10 · Mein Text: Stellungnahme 8
+- 7e `TEST-FR7E` „Présent, passé, projets“: Articles, négation, questions, accords 14 · prendre, vouloir, pouvoir … 10 · Le passé composé 10 · Projets de vacances 8 · Texte inconnu 10 · Mon texte : ma série préférée 8
+- 6e `TEST-FR6E` „Récit, pronoms, futur“: L’imparfait 10 · Raconter au passé 8 · Les pronoms le, la, lui, leur 8 · Les pronoms en et y 6 · Le futur simple 10 · Texte inconnu 10 · Mon texte : ma ville en 2050 8
+- 5e `TEST-FR5E` „Hypothèses, subjonctif, débat“: Le conditionnel 10 · Le subjonctif 12 · qui, que, où, dont 10 · Plus-que-parfait et discours indirect 10 · Texte inconnu 10 · Mon texte : donner son avis 8
+
+Mathe und Deutsch folgen den veröffentlichten Programmen des Ministeriums (Stand um 2008). Die Aufteilung von Deutsch auf 7e und 6e,
+Deutsch 5e und ganz Français sind eine eigene Ordnung nach dem europäischen Referenzrahmen. Bitte mit dem Programm Ihrer Schule vergleichen.
+
 ## Prüfungs-Training `TEST-FR1` – „Prêt pour le test !“
 Für Schülerinnen und Schüler, die zu Hause nicht lernen (können). Gebaut wie der Test Français Modul 1:
 Ex. 1 Les jours · Ex. 2 L’heure und Emploi du temps · Ex. 3 Être et avoir · Ex. 4 Aller · Ex. 5 Texte inconnu · Ex. 6 Production écrite.
@@ -129,7 +176,7 @@ Alte Spielstände aus der Zeit mit Geschichte laden weiter. Ergebnisse und Jeton
 ## Sprachen: Deutsch, Französisch, Englisch
 Das Spiel gibt es auch auf Französisch (`lycee-fr.html`) und Englisch (`lycee-en.html`) – Startseite: „Jouer en français“ / „Play in English“,
 im Startmenü unten 🌐. Die Codes sind dieselben. Der Spielstand bleibt beim Wechsel der Sprache erhalten.
-Kompass-Kapitel und Prüfungs-Trainings gibt es vorerst nur in der deutschen Fassung; `TEST-FR1` bleibt französisch.
+Kompass-Kapitel und Spiele sind in allen drei Sprachen übersetzt. Die Prüfungs-Trainings gibt es vorerst nur in der deutschen Fassung; `TEST-FR1` bleibt französisch.
 
 ## Hörtexte und QR-Codes der Modulhefte
 Die QR-Codes in den Modulheften (Deutsch, Français) und auf den Toolbox-Blättern öffnen die Abspiel-Seite im Ordner `h/`
