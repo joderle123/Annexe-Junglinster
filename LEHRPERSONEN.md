@@ -26,7 +26,7 @@ Andere Jugendliche laufen nur im Hintergrund herum. Man spricht nicht mit ihnen.
 **📒 Mein Jahr** (Knopf oben rechts oder am Brett) zeigt, was jemand schon geschafft hat: Prüfungs-Trainings,
 Kompass-Kapitel, Arbeitsblätter, Lektionen, Level, Garderobe und Abzeichen.
 
-## Fürs echte Leben: 17 Spiele mit Alltagskompetenz
+## Fürs echte Leben: 18 Spiele mit Alltagskompetenz
 Alle stehen oben im Menü **Spiele** (Ball-Knopf oben rechts) und zusätzlich an ihrem Ort in der Schule.
 Eine Druckseite mit Bildern liegt als `Fuers-echte-Leben_Uebersicht.pdf` neben dieser Datei.
 Eine Runde dauert meist 2 bis 5 Minuten. Es passt also in den Einstieg, in die letzten Minuten oder als Station.
@@ -50,7 +50,9 @@ Eine Runde dauert meist 2 bis 5 Minuten. Es passt also in den Einstieg, in die l
 | 🥞 **Nach Rezept** | Kantine | Abwiegen, auf mehr Personen umrechnen; das Rezept gibt es zum Mitnehmen | Mathe: Dreisatz |
 | 🚌 **Abfahrt!** | Haltestelle | Fahrplan lesen, rückwärts rechnen, pünktlich ankommen | Mathe: Zeit |
 | ❤️ **Herzdruck** | Sporthalle | Herzdruckmassage im richtigen Takt | Erste Hilfe |
+| 🧾 **Zu erledigen** | Boulangerie, Hof, Sekretariat | Auf Französisch einkaufen, Zahnarzttermin am Telefon, Formular ausfüllen | Français, Fit for life |
 
+- **Zu erledigen (Fit for life):** Man nimmt einen von fünf Zetteln mit, geht selbst hin und regelt die Sache auf Französisch (auch auf Englisch oder Deutsch). Beim Einkaufen baut man den Satz aus Bausteinen, bezahlt und prüft Rückgeld und Tüte: Manchmal fehlt etwas, dann sagt man es. Am Ende stehen drei Haken und die Sätze zum Mitnehmen. Gute Vorbereitung für einen echten Gang zum Bäcker.
 - **Sternenweg:** Für jede Runde gibt es bis zu 3 Sterne. Sterne schalten fünf Teile für die Garderobe frei (Rucksack bei 10, Pinguin bei 25, Sneaker bei 45, Fuchs bei 75, Flügel bei 120). Jetons gibt es dafür nicht.
 - **Verbindung zum Unterricht:** Nach passenden Teilen im Prüfungs-Training steht der Knopf „In der Annexe ausprobieren“. Er führt direkt ins Spiel.
 - **Idee für die Stunde:** ein Spiel für alle, 5 Minuten. Danach eine Frage: „Was hast du beim zweiten Versuch anders gemacht?“
