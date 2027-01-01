@@ -51,6 +51,7 @@ Eine Runde dauert meist 2 bis 5 Minuten. Es passt also in den Einstieg, in die l
 | 🚌 **Abfahrt!** | Haltestelle | Fahrplan lesen, rückwärts rechnen, pünktlich ankommen | Mathe: Zeit |
 | 🛟 **Seitenlage** | Sporthalle, grüne Matte | An einer beweglichen Übungspuppe: ansprechen, Kopf zurück, 10 Sekunden Atmung prüfen, 112, dann Arm, Hand und Knie selbst legen und die Puppe herüberziehen. Wer etwas auslässt, merkt es am Körper. Dritte Runde: drei Personen, die Verschiedenes brauchen (antwortet, atmet, atmet nicht normal). | Erste Hilfe: genau hinschauen, handeln, dableiben |
 | ✈️ **Flughafen** | Bushaltestelle, Schild „Aéroport“ | Sachen auf Rucksack, Wanne und „bleibt hier“ verteilen, Flasche vorher austrinken, im Körperscanner stillstehen. Dann selbst am Röntgenschirm: acht Taschen drehen und finden, was nicht mit darf. Zum Schluss mit Schildern, Abflugtafel und einer Durchsage auf Französisch und Englisch das Gate finden, das unterwegs wechselt. | Reisen: Regeln der Handgepäckkontrolle, sich orientieren, Durchsagen verstehen, Zeit im Blick |
+| 📦 **Umzug** | Kisten vor dem Wohnhaus | Mit der eigenen Figur heben: Füße nah an die Kiste ziehen, in die Knie gehen, langsam hoch, mit den Füßen drehen. Lichter am Rücken zeigen sofort, wie stark es zieht. Die schwere Kiste geht nur zu zweit und auf drei. Danach Regal, Sofa, Tisch und Schrank zu zweit durch Flur und Tür tragen, ohne Kratzer. | Arbeitswelt: rückenschonend heben und tragen, Hilfe holen, sich abstimmen, räumlich denken |
 | ❤️ **Herzdruck** | Sporthalle | Herzdruckmassage im richtigen Takt | Erste Hilfe |
 | 🧾 **Zu erledigen** | Boulangerie, Apotheke, Coiffeur, Bushaltestelle, Gehweg, Hof, Sekretariat | Auf Französisch einkaufen, in der Apotheke sagen, was wehtut, beim Coiffeur einen Schnitt bestellen, Fahrplan lesen und Bus fahren, jemandem den Weg erklären, Zahnarzttermin am Telefon, Formular ausfüllen | Français, Fit for life |
 | 🗺️ **Kennst du Luxemburg?** | Lesesaal, Relieftisch | Städte, Burgen und Flüsse auf einem echten Relief finden, Entfernungen schätzen, mit dem Ballon Post ausliefern (Himmelsrichtungen, Wind); Duell per Code | Géographie, Allgemeinwissen · 👑 Meister: Richtung und Maßstab, Mitte zwischen zwei Orten, Mündungen, Windnamen |
@@ -72,7 +73,7 @@ Eine Runde dauert meist 2 bis 5 Minuten. Es passt also in den Einstieg, in die l
 - **Verbindung zum Unterricht:** Nach passenden Teilen im Prüfungs-Training steht der Knopf „In der Annexe ausprobieren“. Er führt direkt ins Spiel.
 - **Idee für die Stunde:** ein Spiel für alle, 5 Minuten. Danach eine Frage: „Was hast du beim zweiten Versuch anders gemacht?“
 - Die Flughafen-Regeln (100 ml je Behälter, durchsichtiger Beutel) entsprechen den Angaben des Flughafens Luxemburg. Andere Flughäfen können abweichen.
-- Preise, Verbrauch und Bremswege sind gerundete Beispielwerte. Herzdruck, Seitenlage und 112 ersetzen keinen Erste-Hilfe-Kurs.
+- Preise, Verbrauch und Bremswege sind gerundete Beispielwerte. Herzdruck, Seitenlage und 112 ersetzen keinen Erste-Hilfe-Kurs. Auch die Rücken-Anzeige im Umzug ist ein einfaches Modell.
 - Weitere Spiele mit Lerngehalt: 🌍 Wo ist das? (Lesesaal), 🔐 Tresor knacken (CDI), 🎭 Zeig’s mir! (Kantine, für Teams), 🧱 Bau nach Ansage (SePAS), 🤖 Roboter-Labor, 🌉 Brücken bauen, 🎨 Muster-Studio, 🎹 Beat-Studio.
 
 ## Das Brett und die Codes
