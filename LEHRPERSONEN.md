@@ -58,6 +58,7 @@ Eine Runde dauert meist 2 bis 5 Minuten. Es passt also in den Einstieg, in die l
 - **Verbindung zum Unterricht:** Nach passenden Teilen im Prüfungs-Training steht der Knopf „In der Annexe ausprobieren“. Er führt direkt ins Spiel.
 - **Idee für die Stunde:** ein Spiel für alle, 5 Minuten. Danach eine Frage: „Was hast du beim zweiten Versuch anders gemacht?“
 - Preise, Verbrauch und Bremswege sind gerundete Beispielwerte. Herzdruck und 112 ersetzen keinen Erste-Hilfe-Kurs.
+| 🗺️ **Kennst du Luxemburg?** | Lesesaal, Relieftisch | Städte, Burgen und Flüsse auf einem echten Relief finden, Entfernungen schätzen, mit dem Ballon Post ausliefern (Himmelsrichtungen, Wind); Duell per Code | Géographie, Allgemeinwissen |
 - Weitere Spiele mit Lerngehalt: 🌍 Wo ist das? (Lesesaal), 🔐 Tresor knacken (CDI), 🎭 Zeig’s mir! (Kantine, für Teams), 🧱 Bau nach Ansage (SePAS), 🤖 Roboter-Labor, 🌉 Brücken bauen, 🎨 Muster-Studio, 🎹 Beat-Studio.
 
 ## Das Brett und die Codes
