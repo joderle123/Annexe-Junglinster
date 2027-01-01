@@ -2,8 +2,8 @@
 
 **Annexe Junglinster** ist die Schule als Lernort. Es gibt keine Geschichte. Die Schülerinnen und Schüler laufen frei
 durch die Annexe und üben im eigenen Tempo, was im Unterricht dran ist: Fach-Module (Deutsch, Mathe, Français),
-Prüfungs-Training und die Kompass-Kapitel. In der Pause gibt es Spiele. **Jetons gibt es nur fürs Lernen.**
-Die Minispiele sind frei, bringen aber keine Jetons. Viele davon üben etwas, das man im Alltag braucht (siehe „Fürs echte Leben“).
+Prüfungs-Training und die Kompass-Kapitel. In der Pause gibt es Spiele. **Jetons gibt es fürs Lernen, auch für die Alltagsaufgaben.**
+Sportspiele bringen keine Jetons. Viele andere Spiele üben etwas, das man im Alltag braucht (siehe „Fürs echte Leben“): Dafür gibt es einmalig 1 Jeton beim ersten Schaffen und 1 weiteren bei drei Sternen.
 
 ## So ist die Schule aufgebaut
 Man startet in der **Eingangshalle**. Oben links steht in jedem Raum, wofür er da ist.
@@ -56,7 +56,9 @@ Eine Runde dauert meist 2 bis 5 Minuten. Es passt also in den Einstieg, in die l
 | 🧊 **Noch gut?** | Kantine, an der Theke | Kühlschrank einräumen, „à consommer jusqu’au“ und „de préférence avant“ unterscheiden, kochen, was zuerst weg muss. 👑 Meister: offen oder zu, Datum in sechs Sprachen, drei Tage planen | Haushalt, Français: Packungen lesen |
 
 - **Zu erledigen (Fit for life):** Man nimmt einen von neun Zetteln mit, geht selbst hin und regelt die Sache auf Französisch (auch auf Englisch oder Deutsch). Beim Einkaufen baut man den Satz aus Bausteinen, bezahlt und prüft Rückgeld und Tüte: Manchmal fehlt etwas, dann sagt man es. In der Apotheke prüft man die Packung (Alter, Inhalt, eigene Allergie) und notiert die Einnahme nach Gehör; alle Mittel sind erfunden. Beim Coiffeur liegt ein Foto der Wunschfrisur auf dem Zettel: Geschnitten wird genau das, was man sagt. Vor dem Schnitt zeigt der Kamm die Stelle, manchmal eine falsche, dann muss man es rechtzeitig sagen. Vor dem Schultor fragen zwei Leute nach dem Weg: Sie laufen auf dem Plan einer erfundenen Stadt genau so, wie man es sagt, und links und rechts gelten aus ihrer Sicht. Beim Bus rechnet man vom Termin rückwärts, fragt beim Einsteigen nach, hört die Durchsagen und drückt rechtzeitig STOP; Linie und Orte sind erfunden. Am Ende stehen drei Haken und die Sätze zum Mitnehmen. Gute Vorbereitung für einen echten Gang zum Bäcker.
-- **Sternenweg:** Für jede Runde gibt es bis zu 3 Sterne. Sterne schalten fünf Teile für die Garderobe frei (Rucksack bei 10, Pinguin bei 25, Sneaker bei 45, Fuchs bei 75, Flügel bei 120). Jetons gibt es dafür nicht.
+- **Sternenweg:** Für jede Runde gibt es bis zu 3 Sterne. Sterne schalten fünf Teile für die Garderobe frei (Rucksack bei 10, Pinguin bei 25, Sneaker bei 45, Fuchs bei 75, Flügel bei 120). Dazu kommen Jetons: 1 beim ersten Schaffen einer Runde, 1 weiterer bei drei Sternen, jeweils nur einmal.
+- **Fünf Bereiche:** Unter Leuten, Geld, Zuhause, Unterwegs, Notfall und Sicherheit. Wer in einem Bereich alles einmal geschafft hat, bekommt ein Teil, das es nur dort gibt.
+- **Meisterstücke im Sport:** Zehn sehr schwere Leistungen (zum Beispiel Kicker ohne Gegentor, 5 von 5 Dreiern) bringen je ein eigenes Teil. Im Modus „Minispiele leichter“ zählen sie nicht.
 - **Spuren in der Schule:** Was jemand geschafft hat, bleibt sichtbar: gebaute Möbel und die eigene Brücke im Atelier, Muster in der Galerie, Fähnchen für gefundene Orte auf dem Relieftisch im Lesesaal.
 - **Duell per Code:** Bei „Wo ist das?“ und „Kennst du Luxemburg?“ (Lesesaal), „Augenmaß“ (Saal 1.06), „An der Kasse“ (Kantine, Rückgeld auf Zeit) und „Mein Monat“ (Sekretariat, Jahreskosten schätzen) entsteht nach fünf Aufgaben ein Code mit zehn Zeichen. Wer ihn an einem anderen Gerät eingibt, bekommt dieselben Aufgaben und spielt gegen das Ergebnis. Im Code stehen nur Aufgaben und Punkte, keine Namen; es wird nichts übertragen. Gut für den Einstieg: einen Code an die Tafel schreiben, alle spielen gegen denselben.
 - **Verbindung zum Unterricht:** Nach passenden Teilen im Prüfungs-Training steht der Knopf „In der Annexe ausprobieren“. Er führt direkt ins Spiel.
