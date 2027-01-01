@@ -39,7 +39,7 @@ Eine Runde dauert meist 2 bis 5 Minuten. Es passt also in den Einstieg, in die l
 | ☎️ **112** | Eingangshalle | Notfall melden: wo, was, wer; Rückfragen beantworten | Erste Hilfe, Deutsch: Hören und Sprechen |
 | 🥐 **Boulangerie** | gegenüber der Schule | Bestellungen hören und verstehen | Français: Einkaufen |
 | 🚲 **Radwerkstatt** | Atelier | Platten flicken, Rad prüfen, richtig schalten | Technik, Verkehr |
-| 🧺 **Waschtag** | Sporthalle | Etiketten lesen, sortieren, Programm wählen | Selbstständig wohnen |
+| 🧺 **Waschtag** | Sporthalle | Etiketten lesen, sortieren, Programm wählen | Selbstständig wohnen · 👑 Meister: vom Schaden zur Ursache, was zusammen in die Trommel darf |
 | 🚗 **Bremspunkt** | Straße vor der Schule | Reaktionsweg und Bremsweg bei Tempo, Nässe und Schnee | Verkehr, Mathe: Zusammenhänge · 👑 Meister: müde, am Handy, nasse Straße |
 | 📐 **Zimmerplan** | Kunstraum | Maßstab, Fläche, Budget; danach das Zimmer in 3D ansehen | Mathe: Fläche |
 | ⚡ **Unter Strom** | Atelier | Stromkreise, Reihe und parallel, Sicherung und Verbrauch | Naturwissenschaften |
