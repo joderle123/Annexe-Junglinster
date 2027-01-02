@@ -27,7 +27,7 @@ Andere Jugendliche laufen nur im Hintergrund herum. Man spricht nicht mit ihnen.
 Kompass-Kapitel, Arbeitsblätter, Lektionen, Level, Garderobe und Abzeichen.
 
 ## Fürs echte Leben: 18 Spiele mit Alltagskompetenz
-Alle stehen oben im Menü **Spiele** (Ball-Knopf oben rechts) und zusätzlich an ihrem Ort in der Schule.
+Alle stehen oben im Menü **Spiele** (Ball-Knopf oben rechts) und zusätzlich an ihrem Ort in der Schule. Das Menü öffnet mit **Für dich** (Angefangenes und jeden Tag vier neue Vorschläge); links stehen die sechs Bereiche, Sport, Pausenraum, Knobeln und Gruppe. Unter **Mein Jahr** zeigt „Das hast du geübt“ in kurzen Sätzen, was eine Person in den Alltagsspielen in allen Runden geschafft hat. Das eignet sich als Einstieg in ein Einzelgespräch; es sagt, was im Spiel gelungen ist, und ist keine Bewertung.
 Eine Druckseite mit Bildern liegt als `Fuers-echte-Leben_Uebersicht.pdf` neben dieser Datei.
 Eine Runde dauert meist 2 bis 5 Minuten. Es passt also in den Einstieg, in die letzten Minuten oder als Station.
 
